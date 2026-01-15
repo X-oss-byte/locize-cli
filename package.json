@@ -14,7 +14,7 @@
     "colors": "1.4.0",
     "commander": "9.5.0",
     "csvjson": "5.1.0",
-    "diff": "5.1.0",
+    "diff": "8.0.3",
     "dotenv": "16.3.1",
     "flat": "5.0.2",
     "fluent_conv": "3.2.0",
